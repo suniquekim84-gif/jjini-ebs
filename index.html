@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex, nofollow" />
+<title>찌니 방학 EBS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#5b8cff" />
+<meta name="description" content="찌니의 겨울방학 EBS 무료 강의 모음 — 오늘 본 편을 체크하고, EBS 공식 사이트로만 열어요." />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="찌니 방학 EBS" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ================= 헤더 ================= -->
+  <header class="top">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="30" height="30" fill="none">
+          <rect x="5" y="11" width="38" height="26" rx="7" fill="#fff" opacity=".22"/>
+          <rect x="8" y="14" width="32" height="22" rx="6" fill="#fff"/>
+          <path d="M21 21.2v7.6a1 1 0 0 0 1.5.86l6.4-3.8a1 1 0 0 0 0-1.72l-6.4-3.8a1 1 0 0 0-1.5.86Z" fill="#5b8cff"/>
+          <path d="M15 10 20 15M33 10 28 15" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+          <rect x="19" y="39" width="10" height="3" rx="1.5" fill="#fff"/>
+        </svg>
+      </span>
+      <div class="brand-text">
+        <h1>찌니 방학 EBS</h1>
+        <p>겨울방학 동안 볼 EBS 무료 강의를 한곳에 모았어요</p>
+      </div>
+    </div>
+    <span class="grade-pill">❄️ 예비 초4 · 겨울방학</span>
+  </header>
+
+  <!-- ================= 오늘 요약 카드 ================= -->
+  <section class="hero-card" aria-labelledby="hero-count-label">
+    <div class="hero-main">
+      <p class="hero-date" id="today-date">오늘</p>
+      <div class="hero-count-row">
+        <p class="hero-count-label" id="hero-count-label">오늘 본 편 수</p>
+        <p class="hero-count" aria-live="polite">
+          <strong id="today-count">0</strong><span class="hero-total"> / 5</span>
+        </p>
+      </div>
+      <div class="hero-dots" id="hero-dots" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+    </div>
+    <div class="hero-side">
+      <a class="login-btn" href="https://sso.ebs.co.kr/auth/login" target="_blank" rel="noopener noreferrer">
+        <span>EBS 로그인</span><span class="btn-arrow" aria-hidden="true">↗</span>
+      </a>
+      <p class="login-hint">새 탭에서 열려요</p>
+    </div>
+    <p class="hero-message">
+      <span class="hero-message-icon" aria-hidden="true">💬</span>
+      하루 1편 보고 엄마한테 한 마디 들려주기
+    </p>
+  </section>
+
+  <!-- ================= EBS 무료 프로그램 5선 ================= -->
+  <section class="section" id="programs" aria-labelledby="programs-title">
+    <div class="section-head">
+      <h2 id="programs-title"><span class="section-mark" aria-hidden="true">📺</span> EBS 무료 프로그램 5선</h2>
+      <p class="section-sub">다 본 뒤에 <b>오늘 봤어요</b>를 눌러 체크!</p>
+    </div>
+
+    <div class="grid" id="program-grid">
+
+      <article class="card program" data-id="whycard" style="--accent:#1a66d6; --soft:#e6f1ff">
+        <div class="card-top">
+          <span class="icon" aria-hidden="true">🧪</span>
+          <div class="head-text">
+            <h3>최고다! 호기심딱지</h3>
+            <div class="meta">
+              <span class="tag">과학·호기심</span>
+              <span class="count">지금까지 <b data-count="whycard">0</b>번</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <label class="done" for="done-whycard">
+            <input type="checkbox" id="done-whycard" class="done-check" data-id="whycard" />
+            <span class="box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12.5 10 17.5 19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="done-text">오늘 봤어요</span>
+          </label>
+          <a class="open-btn" href="https://home.ebs.co.kr/whycard/main" target="_blank" rel="noopener noreferrer">
+            EBS 열기 <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card program" data-id="3kingdoms" style="--accent:#b54c00; --soft:#fff0e1">
+        <div class="card-top">
+          <span class="icon" aria-hidden="true">📜</span>
+          <div class="head-text">
+            <h3>한자로 통하는 삼국지</h3>
+            <div class="meta">
+              <span class="tag">한자·이야기</span>
+              <span class="count">지금까지 <b data-count="3kingdoms">0</b>번</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <label class="done" for="done-3kingdoms">
+            <input type="checkbox" id="done-3kingdoms" class="done-check" data-id="3kingdoms" />
+            <span class="box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12.5 10 17.5 19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="done-text">오늘 봤어요</span>
+          </label>
+          <a class="open-btn" href="https://home.ebs.co.kr/3kingdoms/main" target="_blank" rel="noopener noreferrer">
+            EBS 열기 <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card program" data-id="software" style="--accent:#087a53; --soft:#e2f6ee">
+        <div class="card-top">
+          <span class="icon" aria-hidden="true">💻</span>
+          <div class="head-text">
+            <h3>헬로! EBS 소프트웨어!</h3>
+            <div class="meta">
+              <span class="tag">코딩·엔트리 21강</span>
+              <span class="count">지금까지 <b data-count="software">0</b>번</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <label class="done" for="done-software">
+            <input type="checkbox" id="done-software" class="done-check" data-id="software" />
+            <span class="box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12.5 10 17.5 19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="done-text">오늘 봤어요</span>
+          </label>
+          <a class="open-btn" href="https://mid.ebs.co.kr/pleasure/course/view?courseId=10021654" target="_blank" rel="noopener noreferrer">
+            EBS 열기 <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card program" data-id="mit" style="--accent:#c62b68; --soft:#ffe8f0">
+        <div class="card-top">
+          <span class="icon" aria-hidden="true">🍦</span>
+          <div class="head-text">
+            <h3>매직 아이스크림 트럭</h3>
+            <div class="meta">
+              <span class="tag">영어·파닉스</span>
+              <span class="count">지금까지 <b data-count="mit">0</b>번</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <label class="done" for="done-mit">
+            <input type="checkbox" id="done-mit" class="done-check" data-id="mit" />
+            <span class="box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12.5 10 17.5 19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="done-text">오늘 봤어요</span>
+          </label>
+          <a class="open-btn" href="https://home.ebs.co.kr/mit/main" target="_blank" rel="noopener noreferrer">
+            EBS 열기 <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+      <article class="card program" data-id="winter4" style="--accent:#564fd6; --soft:#ebeaff">
+        <div class="card-top">
+          <span class="icon" aria-hidden="true">❄️</span>
+          <div class="head-text">
+            <h3>EBS 초등 겨울방학생활 4학년</h3>
+            <div class="meta">
+              <span class="tag">방학 루틴 10강 · 예비 초4</span>
+              <span class="count">지금까지 <b data-count="winter4">0</b>번</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <label class="done" for="done-winter4">
+            <input type="checkbox" id="done-winter4" class="done-check" data-id="winter4" />
+            <span class="box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12.5 10 17.5 19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="done-text">오늘 봤어요</span>
+          </label>
+          <a class="open-btn" href="https://primary.ebs.co.kr/course/view?courseId=100007142" target="_blank" rel="noopener noreferrer">
+            EBS 열기 <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= 함께 열어 보기 ================= -->
+  <section class="section" id="extra" aria-labelledby="extra-title">
+    <div class="section-head">
+      <h2 id="extra-title"><span class="section-mark" aria-hidden="true">📚</span> 함께 열어 보기</h2>
+      <p class="section-sub">겨울방학생활 3학년 복습용</p>
+    </div>
+
+    <div class="grid grid-one">
+      <article class="card program card-wide" data-id="winter3" style="--accent:#0a7a7a; --soft:#e1f5f5">
+        <div class="card-top">
+          <span class="icon" aria-hidden="true">🔁</span>
+          <div class="head-text">
+            <h3>겨울방학생활 3학년 (복습)</h3>
+            <div class="meta">
+              <span class="tag">복습용</span>
+              <span class="count">지금까지 <b data-count="winter3">0</b>번</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <label class="done" for="done-winter3">
+            <input type="checkbox" id="done-winter3" class="done-check" data-id="winter3" data-extra="true" />
+            <span class="box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12.5 10 17.5 19 7.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="done-text">오늘 봤어요</span>
+          </label>
+          <a class="open-btn" href="https://primary.ebs.co.kr/course/view?courseId=100007141" target="_blank" rel="noopener noreferrer">
+            EBS 열기 <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>모든 강의는 <b>EBS 공식 사이트</b>로만 열려요 · 광고·유튜브 연결 없음</p>
+    <p class="foot-small">태블릿 브라우저 메뉴에서 <b>홈 화면에 추가</b>를 누르면 앱처럼 열려요</p>
+  </footer>
+
+</div>
+
+<script src="./app.js" defer></script>
+</body>
+</html>
