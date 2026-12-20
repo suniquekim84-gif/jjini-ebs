@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="찌니 방학 EBS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f7dff"/>
+      <stop offset="0.56" stop-color="#6b5cff"/>
+      <stop offset="1" stop-color="#9a5cf6"/>
+    </linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="438" cy="82" r="78" fill="#ffffff" opacity="0.12"/>
+  <circle cx="64" cy="446" r="104" fill="#ffffff" opacity="0.10"/>
+  <!-- TV 안테나 -->
+  <path d="M196 122 L234 160 M316 122 L278 160" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
+  <!-- TV 본체 -->
+  <rect x="92" y="158" width="328" height="208" rx="46" fill="#ffffff"/>
+  <rect x="120" y="186" width="272" height="152" rx="28" fill="url(#scr)"/>
+  <!-- 재생 버튼 -->
+  <circle cx="256" cy="262" r="54" fill="#ff8a3d"/>
+  <path d="M237.5 232.5v59a8 8 0 0 0 12.2 6.9l48.4-29.5a8 8 0 0 0 0-13.8l-48.4-29.5a8 8 0 0 0-12.2 6.9Z" fill="#ffffff"/>
+  <!-- 받침대 -->
+  <rect x="206" y="380" width="100" height="16" rx="8" fill="#ffffff"/>
+  <rect x="160" y="400" width="192" height="16" rx="8" fill="#ffffff" opacity="0.88"/>
+  <!-- EBS 글자 -->
+  <text x="258" y="470" text-anchor="middle" font-family="'DejaVu Sans', 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif" font-weight="900" font-size="56" letter-spacing="5" fill="#ffffff">EBS</text>
+  <!-- 반짝이 -->
+  <path d="M424 196l9 22 22 9-22 9-9 22-9-22-22-9 22-9z" fill="#ffd166"/>
+  <circle cx="86" cy="206" r="9" fill="#ffd166"/>
+</svg>
